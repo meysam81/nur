@@ -9,28 +9,28 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0maljl8hakwy6y448lpmx00hdyfrdndmh6ny4n4z9pnvx10qngx0";
-    x86_64-linux = "1cv8gr7kdn3sqaqrzwqr8arzasmkzc87jyxlg0wsxhacy8dlv1wv";
-    armv6l-linux = "1q096bks0ficbapf9rr72kk7zyjcfhpkri2q500a14ls5lsly1lb";
-    armv7l-linux = "08br4mnciya8w6pg5khyzxr8ddzjb6bl14s08x2j32lwd0x4xadp";
-    aarch64-linux = "1ygrllfxh09f6ap2psa3n1gfagas4sgl5qih7kd2dpv9bm3n5jj9";
-    x86_64-darwin = "16q9qgcwh53nzpwv3d55k4nwnanggxrrybmqrpla8asspsgwz8an";
-    aarch64-darwin = "17v1x1fsf0y1iqcgkzx3jsn2c5w8sk77m0i6yjzia7az6pjv1sjm";
+    i686-linux = "1a9zyzzmb9ndsw4f0kc3ib0sddxf9gamrm95m3yfq95f7m5p0qcy";
+    x86_64-linux = "1v2f10baw2881pjp9nsy9j6llhv0sgw0i11c2g96ngv6fyily3hz";
+    armv6l-linux = "1b09f93qz9n18c3rxmnxp4wys81y1zqn9xfl3mgbxgrzmk698wbx";
+    armv7l-linux = "15q2is8h3brdqlrhj44mmfbxzx17bm2h284aif4f3s3d10c1k63q";
+    aarch64-linux = "137mgz4b5841xr1lc6cam9h9glgsr02g3y3ky0gyqd8axwsp2faf";
+    x86_64-darwin = "07lgg73arqj3w32w172rwgam4xsv804zlrj68wwcw5100xjhbrfb";
+    aarch64-darwin = "1kh5k8rgmijy7wryn0s23ns9fnwyb041d9x50kl361rc5vdicjcj";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.3/serversnag_1.7.3_linux_386.tar.gz";
-    x86_64-linux = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.3/serversnag_1.7.3_linux_amd64.tar.gz";
-    armv6l-linux = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.3/serversnag_1.7.3_linux_armv6.tar.gz";
-    armv7l-linux = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.3/serversnag_1.7.3_linux_armv7.tar.gz";
-    aarch64-linux = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.3/serversnag_1.7.3_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.3/serversnag_1.7.3_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.3/serversnag_1.7.3_darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.4/serversnag_1.7.4_linux_386.tar.gz";
+    x86_64-linux = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.4/serversnag_1.7.4_linux_amd64.tar.gz";
+    armv6l-linux = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.4/serversnag_1.7.4_linux_armv6.tar.gz";
+    armv7l-linux = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.4/serversnag_1.7.4_linux_armv7.tar.gz";
+    aarch64-linux = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.4/serversnag_1.7.4_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.4/serversnag_1.7.4_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/developer-friendly/serversnag/releases/download/v1.7.4/serversnag_1.7.4_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "serversnag";
-  version = "1.7.3";
+  version = "1.7.4";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
