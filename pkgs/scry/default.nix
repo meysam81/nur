@@ -9,28 +9,28 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0q9pk1qnkm7d1ghc1kfsldsgiy08fwqxnnr7r8ji094j23nizc0k";
-    x86_64-linux = "1c7lyidbzsi3fy42q8833y19m55xwc7w2qklwnm4awijkc4phg08";
-    armv6l-linux = "01flqr2mfl3331rk5rw57jb2j74fb99ndcaisyzv3iijk2vaj7d0";
-    armv7l-linux = "1dfv3bpn334pamqslrs8albcbh7wgajcrh02r55ngrmy41fpqy9a";
-    aarch64-linux = "1f7d1n0fddiqnq6ms3gm9zlkn6n4anjk5b1p7vgqyfihfw65ps1y";
-    x86_64-darwin = "09hfzgpmpg3l96z392likbjfkkvvlswx6s6kmbc6i8fnwjmix831";
-    aarch64-darwin = "1mz72999zajqxp8aw9ch0wf7kgzjipa6wl50mpndd60vyqmix1da";
+    i686-linux = "0prsdivsqw05d8ak20midnccnp1474a9idxwlrrxpnk91l0vk36c";
+    x86_64-linux = "1cj9ncqi1q76nbqzrxpa4x71dlc1q494gp8d7gf2zvsis0h3yc0s";
+    armv6l-linux = "1vv0jacbzqd4jv2kklan84wkblnc9mbn2a9j0i61r9cpxv3xqzqq";
+    armv7l-linux = "14dxm4fl4sqxv4lmj0gq0nf23zv03v1ng0alg0y4j548xiqfpzwx";
+    aarch64-linux = "1l2qm2hbinb2fkxhdy7vnirfqdvh5010lmdvif4ijlqvwlxdmisg";
+    x86_64-darwin = "1cdi476jshr96mz6b4sqsx2pmvzw3gxzjqcpz1bhn4n17g7hc0fx";
+    aarch64-darwin = "1az1nahxgv6bbqxj823n2b04r2b557r978q69i0d0jqxfviq1wc0";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/meysam81/scry/releases/download/v0.0.3/scry_linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/meysam81/scry/releases/download/v0.0.3/scry_linux_amd64.tar.gz";
-    armv6l-linux = "https://github.com/meysam81/scry/releases/download/v0.0.3/scry_linux_armv6.tar.gz";
-    armv7l-linux = "https://github.com/meysam81/scry/releases/download/v0.0.3/scry_linux_armv7.tar.gz";
-    aarch64-linux = "https://github.com/meysam81/scry/releases/download/v0.0.3/scry_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/meysam81/scry/releases/download/v0.0.3/scry_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/meysam81/scry/releases/download/v0.0.3/scry_darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/meysam81/scry/releases/download/v0.0.4/scry_linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/meysam81/scry/releases/download/v0.0.4/scry_linux_amd64.tar.gz";
+    armv6l-linux = "https://github.com/meysam81/scry/releases/download/v0.0.4/scry_linux_armv6.tar.gz";
+    armv7l-linux = "https://github.com/meysam81/scry/releases/download/v0.0.4/scry_linux_armv7.tar.gz";
+    aarch64-linux = "https://github.com/meysam81/scry/releases/download/v0.0.4/scry_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/meysam81/scry/releases/download/v0.0.4/scry_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/meysam81/scry/releases/download/v0.0.4/scry_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "scry";
-  version = "0.0.3";
+  version = "0.0.4";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
